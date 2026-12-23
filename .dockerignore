@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Unlike .gitignore, a bare name matches only at the context root; `**/` matches at any depth.
+**/node_modules
+**/dist
+**/test-results
+**/.env
+**/.env.*
+!.env.example
+**/*.tsbuildinfo
+**/.DS_Store
+.git
+data
+.design
+design
